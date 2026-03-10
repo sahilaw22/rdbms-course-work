@@ -41,12 +41,3 @@ Course workspace for DBMS/SQL labs, ER diagrams, and mini‑projects. Everything
   mysql -u <user> -p <database> < labs/lab-01/queries.sql
   ```
   Adjust for other engines (PostgreSQL: `psql -f`, SQL Server: `sqlcmd -i`).
-
----
-
-## Next Steps
-
-- Add lab folders with schemas and sample data.
-- Document any engine-specific quirks (collations, AUTO_INCREMENT vs. SERIAL, date functions).
-- Extend the attendance ER diagram into full DDL and test cases.
-
